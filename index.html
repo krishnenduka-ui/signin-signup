@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Signup and Signin Page</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.png" alt="Travel App Logo" class="logo">
+    </header>
+    <main>
+    <div class="container">
+        <h1>SignUp</h1>
+        <form id="signupForm">
+            <input type="text" id="name" placeholder="Full Name" />
+            <span class="error" id="nameError"></span>
+
+            <input type="email" id="email" placeholder="Email" />
+            <span class="error" id="emailError"></span>
+
+            <input type="number" id="phone" placeholder="Phone Number" />
+            <span class="error" id="phoneError"></span>
+
+            <input type="text" id="city" placeholder="City" />
+            <span class="error" id="cityError"></span>
+
+            <div class="password-box">
+                <input type="password" id="password" placeholder="Password" />
+                <span class="toggle" onclick="togglePassword('password')">👁</span>
+
+            </div>
+            <span class="error" id="passwordError"></span>
+
+            <div class="password-box">
+
+                <input type="password" id="confirmPassword" placeholder="Confirm Password " />
+                <span class="toggle" onclick="togglePassword('confirmPassword')">👁</span>
+            </div>
+            <span class="error" id="confirmPasswordError"></span>
+
+            <button type="submit">SignUp</button>
+
+            <p>Already registered?<a href="signin.html">SignIn</a></p>
+
+
+        </form>
+    </div>
+    </main>
+
+    <script src="js/authentication.js"></script>
+</body>
+
+</html>
